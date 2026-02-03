@@ -1,45 +1,28 @@
 # Michael Leese
 
 Full Stack Developer with enterprise experience at PwC and active freelance delivery.  
-I build calm, reliable, and maintainable web applications with a strong backend foundation.
+I build calm, reliable web applications with strong backend foundations.
 
-## What I do
-- Full-stack web development (frontend + backend)
-- Product-style applications, not demos
-- Clear delivery processes and client-safe solutions
+## Focus
+- Freelance full-stack development
+- Product-style applications (not demos)
+- Clear delivery, maintainable code, client-safe solutions
 
-## Current focus
-- Freelance Full Stack Developer
-- Building **SecureGRC Pro** — a modern Governance, Risk & Compliance platform  
-  (Next.js 14, TypeScript, Tailwind, Supabase) — *commercial / private code*
-- Developing personal products and refining my freelance tooling
+## Current
+- **SecureGRC Pro** — Commercial GRC platform  
+  Next.js, TypeScript, Tailwind, Supabase *(private code)*
+- Ongoing personal product development and tooling
 
-## Tech I work with
-**Frontend**
-- Next.js, React, TypeScript, Tailwind CSS
+## Core stack
+**Frontend:** Next.js, React, TypeScript, Tailwind  
+**Backend:** Python, Django, Django REST Framework, Flask  
+**Cloud:** AWS (Cloud Practitioner), Supabase  
+**Other:** REST APIs, authentication, OpenAI integrations
 
-**Backend**
-- Python, Django, Django REST Framework, Flask
-- REST APIs, authentication, data modelling
+## Selected work
+- **SecureGRC Pro** — Commercial platform (private)
+- **CharityFund** — Django fundraising platform
+- **ReciPys** — Flask recipe-sharing app
+- **Galactic Gunners** — Phaser 3 browser game
 
-**Cloud & tooling**
-- AWS (Cloud Practitioner)
-- Supabase
-- GitHub, CI/CD
-- OpenAI / AI-integrated workflows
-
-## Selected projects
-- **SecureGRC Pro** — Commercial GRC platform (private repo)
-- **CharityFund** — Full-stack Django fundraising platform
-- **ReciPys** — Flask-based social recipe application
-- **Galactic Gunners** — Browser game built with Phaser 3
-
-## Background
-- PwC — Full Stack Developer (UK, London)
-- Team experience on enterprise Django platforms and early OpenAI initiatives
-- Lead developer support for TAMHI (voluntary)
-- Based in Sicily, working remotely with international clients
-
-## Get in touch
-- 🌐 Portfolio: (your site URL)
-- 💼 LinkedIn: (your LinkedIn URL)
+📍 Sicily • 🌐 Portfolio • 💼 LinkedIn
